@@ -4,6 +4,11 @@ All notable changes to SpeechKit-Voz will be documented in this file.
 
 SpeechKit-Voz follows semantic versioning. Source-breaking changes ship in a new major version.
 
+## [1.2.0] - 2026-12-12
+
+- Supports SpeechKit 2.x, 3.x, and 4.x. SpeechKit 4.0 changes no API this
+  package uses.
+
 ## [1.1.0] - 2026-11-20
 
 - Supports SpeechKit 2.x and 3.x.
