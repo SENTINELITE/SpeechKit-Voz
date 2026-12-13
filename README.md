@@ -22,7 +22,7 @@ It transcribes completed audio: imported files and recordings after capture ends
 - iOS 18+
 - macOS 15+
 - visionOS 2+
-- SpeechKit 2.x or 3.x
+- SpeechKit 2.x, 3.x, or 4.x
 - Apple Silicon on macOS for the Core ML build
 
 VOZ is unavailable on watchOS because it runs on Core ML. The package still declares watchOS 11 so a multi-platform app can depend on it from every target; the VOZ API is simply absent there.
